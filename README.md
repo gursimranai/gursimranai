@@ -48,16 +48,6 @@ I believe the best way to learn is by building and documenting the journey. That
 
 ---
 
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=gursimranai&show_icons=true&theme=transparent&hide_border=true)
-
-![](https://streak-stats.demolab.com?user=gursimranai&theme=transparent&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=gursimranai&layout=compact&theme=transparent&hide_border=true)
-
----
-
 ![](https://komarev.com/ghpvc/?username=gursimranai&style=flat-square&color=blue)
 
 ---
