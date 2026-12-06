@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="360" viewBox="0 0 1200 360" role="img"
+     aria-labelledby="title desc">
+  <title id="title">Gursimran Singh — AI Engineering Universe</title>
+  <desc id="desc">An animated dark futuristic banner with a neural network, flowing data paths, and the tagline Building Intelligence. Engineering Possibilities.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080D19"/>
+      <stop offset="55%" stop-color="#0E1626"/>
+      <stop offset="100%" stop-color="#151F32"/>
+    </linearGradient>
+    <linearGradient id="cyanViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00CFFF"/>
+      <stop offset="52%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="ambient">
+      <stop offset="0%" stop-color="#00CFFF" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#00CFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8BA3C7" stroke-opacity=".075" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#8BA3C7" fill-opacity=".18"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <clipPath id="round">
+      <rect x="0" y="0" width="1200" height="360" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="360" fill="url(#background)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <ellipse cx="990" cy="180" rx="310" ry="260" fill="url(#ambient)"/>
+    <ellipse cx="210" cy="15" rx="270" ry="180" fill="#8B5CF6" opacity=".055" filter="url(#softGlow)"/>
+
+    <!-- Decorative orbit rings -->
+    <g fill="none" stroke="url(#cyanViolet)" stroke-opacity=".16">
+      <ellipse cx="950" cy="178" rx="205" ry="112" transform="rotate(-24 950 178)"/>
+      <ellipse cx="950" cy="178" rx="155" ry="82" transform="rotate(28 950 178)"/>
+      <ellipse cx="950" cy="178" rx="105" ry="55" transform="rotate(-42 950 178)"/>
+    </g>
+
+    <!-- Neural network connections -->
+    <g fill="none" stroke="#45BDEB" stroke-opacity=".48" stroke-width="1.5">
+      <path d="M790 92L890 65L986 105L1080 68L1130 132"/>
+      <path d="M790 92L855 177L986 105L1040 218L1130 132"/>
+      <path d="M855 177L790 263L930 285L1040 218L1130 270"/>
+      <path d="M890 65L930 285M986 105L930 285M1080 68L1040 218M1130 132L1130 270"/>
+      <path d="M855 177L986 105L1130 270" stroke="#A855F7" stroke-opacity=".35"/>
+    </g>
+
+    <!-- Traveling data packets -->
+    <g filter="url(#glow)">
+      <circle r="3.5" fill="#00CFFF">
+        <animateMotion dur="5s" repeatCount="indefinite" path="M790 92L890 65L986 105L1080 68L1130 132"/>
+      </circle>
+      <circle r="3" fill="#A855F7">
+        <animateMotion dur="6.5s" repeatCount="indefinite" path="M790 263L930 285L1040 218L1130 270"/>
+      </circle>
+      <circle r="2.8" fill="#FFFFFF">
+        <animateMotion dur="7s" repeatCount="indefinite" path="M855 177L986 105L1040 218L1130 270"/>
+      </circle>
+    </g>
+
+    <!-- Neural nodes -->
+    <g filter="url(#glow)">
+      <g fill="#0E1626" stroke="#00CFFF" stroke-width="2">
+        <circle cx="790" cy="92" r="7"><animate attributeName="r" values="6;9;6" dur="3.2s" repeatCount="indefinite"/></circle>
+        <circle cx="890" cy="65" r="5"/>
+        <circle cx="986" cy="105" r="8"><animate attributeName="r" values="7;10;7" dur="4s" repeatCount="indefinite"/></circle>
+        <circle cx="1080" cy="68" r="5"/>
+        <circle cx="1130" cy="132" r="7"/>
+        <circle cx="855" cy="177" r="8"><animate attributeName="r" values="7;10;7" dur="3.6s" repeatCount="indefinite"/></circle>
+        <circle cx="1040" cy="218" r="7"/>
+        <circle cx="790" cy="263" r="5"/>
+        <circle cx="930" cy="285" r="7"/>
+        <circle cx="1130" cy="270" r="6"/>
+      </g>
+      <circle cx="986" cy="105" r="17" fill="#00CFFF" opacity=".12">
+        <animate attributeName="opacity" values=".05;.22;.05" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="855" cy="177" r="19" fill="#A855F7" opacity=".10">
+        <animate attributeName="opacity" values=".04;.2;.04" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Left-side identity -->
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="76" y="94" fill="#8BA3C7" font-size="13" font-weight="700" letter-spacing="4">WELCOME TO MY DIGITAL WORKSPACE</text>
+      <text x="72" y="157" fill="#F8FAFC" font-size="49" font-weight="800" letter-spacing="-.8">GURSIMRAN SINGH</text>
+      <rect x="76" y="181" width="390" height="3" rx="1.5" fill="url(#cyanViolet)">
+        <animate attributeName="width" values="70;390;390" keyTimes="0;.45;1" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="76" y="224" fill="#00CFFF" font-size="20" font-weight="700" letter-spacing="3">AI ENGINEERING UNIVERSE</text>
+      <text x="76" y="263" fill="#CBD5E1" font-size="16" letter-spacing=".7">Building Intelligence. Engineering Possibilities.</text>
+      <text x="76" y="307" fill="#71839F" font-size="12" letter-spacing="2.2">LEARN  /  BUILD  /  EXPERIMENT  /  ENGINEER</text>
+    </g>
+
+    <!-- Small live indicator -->
+    <g transform="translate(1080 315)">
+      <circle cx="0" cy="0" r="4" fill="#00CFFF">
+        <animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="14" y="4" fill="#8BA3C7" font-family="Segoe UI, Arial, sans-serif" font-size="10" letter-spacing="1.5">SYSTEM ONLINE</text>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#47617F" stroke-opacity=".45"/>
+    <path d="M24 26H180M24 26V82M1176 334H1020M1176 334V278" fill="none" stroke="url(#cyanViolet)" stroke-width="2" stroke-opacity=".7"/>
+  </g>
+</svg>
